@@ -1,16 +1,80 @@
-## Hi there 👋
+# Hi there 👋 I'm Shumaila Nazir
 
-<!--
-**shumaila774/shumaila774** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst | Business Intelligence | Data Science | DevOps
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+MBA in Business Analytics with professional qualifications in Data Science, Data Analytics, DevOps and Software Engineering.
+
+Passionate about transforming complex data into actionable business insights and developing reliable, data-driven technology solutions.
+
+- 📊 Data Analytics and Business Intelligence
+- 🐍 Python and SQL Programming
+- 📈 Power BI, DAX and Power Query
+- ☁️ Cloud Computing and DevOps
+- 🎯 Open to professional opportunities
+
+## 🛠️ Technical Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+
+## 🚀 Featured Projects
+
+### IBM DevOps Capstone Project
+
+Customer Accounts Microservice — practical application of REST APIs, automated testing, containerization and CI/CD workflows.
+
+**Technologies:** Python, Flask, Docker, Kubernetes, GitHub Actions and CI/CD.
+
+[View Project](https://github.com/shumaila774/devops-capstone-project)
+
+## 🎓 Education
+
+- **MBA in Business Analytics**  
+  O.P. Jindal Global University
+
+- **Master's in Inorganic Chemistry**  
+  The Islamia University of Bahawalpur
+
+## 🏆 Professional Certifications
+
+- IBM DevOps and Software Engineering Professional Certificate
+- IBM Data Science
+- Google Data Analytics
+
+## 📌 Areas of Expertise
+
+| Data Analytics | DevOps & Engineering |
+|---|---|
+| Data Cleaning | Docker & Kubernetes |
+| Exploratory Data Analysis | CI/CD Pipelines |
+| SQL Queries | Git & GitHub |
+| Business Intelligence | Cloud Computing |
+| Power BI Dashboards | REST APIs |
+| Data Visualization | Software Testing |
+
+## 🎯 Career Interests
+
+- Data Analyst
+- Business Intelligence Analyst
+- Junior Data Engineer
+- Junior DevOps Engineer
+
+## 🤝 Connect With Me
+
+Open to professional opportunities, collaborative projects and continuous learning.
+
+---
+
+⭐ Explore my repositories to see my technical projects and professional development.
