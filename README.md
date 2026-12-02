@@ -73,8 +73,12 @@ Customer Accounts Microservice — practical application of REST APIs, automated
 
 ## 🤝 Connect With Me
 
-Open to professional opportunities, collaborative projects and continuous learning.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shumaila-nazir-b816022b3/)
 
----
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shumailanazir2023@gmail.com)
+
+Open to professional opportunities in Data Analytics, Business Intelligence, Data Engineering and DevOps.
+
+Let's connect and collaborate!
 
 ⭐ Explore my repositories to see my technical projects and professional development.
