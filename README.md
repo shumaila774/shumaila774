@@ -1,6 +1,6 @@
 ![Welcome Banner](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0D9488&height=230&section=header&text=Shumaila%20Nazir&fontSize=45&fontColor=FFFFFF&fontAlignY=30&desc=Data%20Analyst%20%7C%20MBA%20Business%20Analytics&descSize=20&descAlignY=52)
 
-👋 I'm Shumaila Nazir # 👋 Welcome to My Portfolio
+👋 I'm Shumaila Nazir  👋 Welcome to My Portfolio
 
 ### Data Analyst | Business Intelligence | Data Science | DevOps
 
